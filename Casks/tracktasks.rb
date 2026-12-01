@@ -1,6 +1,6 @@
 cask "tracktasks" do
-  version "1.1.1"
-  sha256 "e45842f8e3f57d25363a3d8b98bf6172a101a68d9df86789a2b48c58909d3196"
+  version "1.2.0"
+  sha256 "402426ca280ec328bdb056c744c1ebd7f1b37cc35507932b95cb8ac2d821db36"
 
   url "https://github.com/SurfGoffDude/TrackTasks/releases/download/v#{version}/TrackTasks-#{version}.zip"
   name "TrackTasks"
